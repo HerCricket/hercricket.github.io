@@ -26,7 +26,7 @@ def hundred_balls(path, name):
 def run():
     where = {p.stem: p for p in RAW.glob('*_female_json/*.json')}
     R = {f: collections.defaultdict(list) for f in FMT}
-    for file in (OUT / 'p').glob('*.js'):
+    for file in sorted((OUT / 'p').glob('*.js')):
         p = read(file); catches = collections.Counter(); six = collections.Counter(); last = {}
         for mid, d, f, team, opp, bat, bowl, ct, st, _ in p['x']:
             if f not in R: continue

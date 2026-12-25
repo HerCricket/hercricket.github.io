@@ -47,7 +47,7 @@ def slug(s): return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', s).
 def run():
     root = ROOT / 'data'; B = json.load(open(root / 'bio.json', encoding='utf-8'))
     pic = json.load(open(root / 'ground_photos.json', encoding='utf-8')) if (root / 'ground_photos.json').exists() else {}
-    M = [read(p) for p in (OUT / 'm').glob('*.js')]; M = [m for m in M if m['v']]
+    M = [read(p) for p in sorted((OUT / 'm').glob('*.js'))]; M = [m for m in M if m['v']]
     split = lambda m: [x.strip() for x in m['v'].split(',')]
     towns = collections.defaultdict(collections.Counter)      # ground name -> cities seen, to fill in a missing city
     for m in M:
