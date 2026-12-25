@@ -128,19 +128,20 @@ def js(path, obj):
 def update():
     def get(s):
         z = RAW / (s + '.zip'); tmp = RAW / (s + '.part')
-        req = urllib.request.Request('https://cricsheet.org/downloads/%s.zip' % s, headers={'User-Agent': 'Mozilla/5.0'})
+        req = urllib.request.Request('https://cricsheet.org/downloads/%s.zip' % s, headers={'User-Agent': 'cricket-stats-site/1.0'})
         if z.exists(): req.add_header('If-Modified-Since', email.utils.formatdate(z.stat().st_mtime, usegmt=True))   # only when there is something new
         try:
             with urllib.request.urlopen(req, timeout=120) as r, open(tmp, 'wb') as f: shutil.copyfileobj(r, f); when = email.utils.parsedate_to_datetime(r.headers['Last-Modified']).timestamp() if r.headers.get('Last-Modified') else None
         except urllib.error.HTTPError as e:
             if e.code == 304: return s + ' (nothing new)'
             raise
+        if not zipfile.is_zipfile(tmp): raise RuntimeError('Cricsheet sent this instead of %s: %s' % (s, ' '.join(re.sub('<[^>]*>', ' ', tmp.read_bytes()[:3000].decode('utf-8', 'replace')).split())[:300]))
         with zipfile.ZipFile(tmp) as q: q.extractall(RAW / s)   # a half download fails here and is fetched again next time
         if when: os.utime(tmp, (when, when))
         tmp.replace(z)
         return s
     RAW.mkdir(parents=True, exist_ok=True)
-    req = urllib.request.Request('https://cricsheet.org/register/people.csv', headers={'User-Agent': 'Mozilla/5.0'})
+    req = urllib.request.Request('https://cricsheet.org/register/people.csv', headers={'User-Agent': 'cricket-stats-site/1.0'})
     with urllib.request.urlopen(req, timeout=120) as r: (RAW / 'people.csv').write_bytes(r.read())
     with ThreadPoolExecutor(6) as ex:
         for s in ex.map(get, SETS): print('downloaded', s)
