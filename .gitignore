@@ -1,0 +1,8 @@
+# downloaded or rebuilt every day
+data/raw/
+data/new_site_data/
+data/previous_site_data/
+data/update_log.txt
+data/update.lock
+site/data/
+__pycache__/

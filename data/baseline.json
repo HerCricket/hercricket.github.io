@@ -1,0 +1,38 @@
+{
+ "matches": 4692,
+ "players": 3434,
+ "last": "2026-12-23",
+ "day": "2026-12-25",
+ "count": {
+  "Test": 25,
+  "ODI": 632,
+  "T20I": 2257,
+  "WBBL": 562,
+  "DomT20": 528,
+  "Leagues": 85,
+  "Dom50": 327,
+  "Hundred": 188,
+  "WPL": 88
+ },
+ "files": {
+  "gr": 334,
+  "grounds.js": 1,
+  "h": 161,
+  "index.js": 1,
+  "lead_Dom50.js": 1,
+  "lead_DomT20.js": 1,
+  "lead_Hundred.js": 1,
+  "lead_Leagues.js": 1,
+  "lead_ODI.js": 1,
+  "lead_T20I.js": 1,
+  "lead_Test.js": 1,
+  "lead_WBBL.js": 1,
+  "lead_WPL.js": 1,
+  "m": 4692,
+  "matches.js": 1,
+  "p": 3434,
+  "records.js": 1,
+  "v": 3155,
+  "versus.js": 1
+ }
+}

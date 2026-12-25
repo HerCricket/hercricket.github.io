@@ -1,0 +1,40 @@
+[
+{"id":"1543895","f":"ODI","d":"2026-12-22","teams":["South Africa","India"],"ev":"India Women tour of South Africa","lb":"Match 3","v":"Mangaung Oval","c":"Bloemfontein","res":"India won by 154 runs","win":"India","pom":["Shafali Verma"],"toss":"India won the toss and chose to bat",
+"inn":[
+{"t":"India","r":378,"w":5,"o":"50","ex":{"byes":1,"legbyes":4,"wides":17},
+"bat":[["Pratika Rawal","b Kapp",8,15,1,0],["Smriti Mandhana","b Sekhukhune",137,117,15,2],["Shafali Verma","c Anneke Bosch b Mlaba",131,119,11,5],["Harmanpreet Kaur","c Anneke Bosch b Mlaba",9,10,0,0],["Richa Ghosh","c Ayabonga Khaka b Kapp",7,4,1,0],["Jemimah Rodrigues","not out",37,19,7,0],["Deepti Sharma","not out",27,16,3,0]],
+"dnb":["P Rawat","Sayali Satghare","JN Kalita","Shree Charani"],
+"fow":[[17,"Pratika Rawal","4.2"],[272,"Smriti Mandhana","39.4"],[302,"Harmanpreet Kaur","43.2"],[303,"Shafali Verma","43.4"],[320,"Richa Ghosh","44.3"]],
+"bowl":[["Marizanne Kapp","8",0,46,2],["Ayabonga Khaka","10",0,57,0],["Nadine de Klerk","4",0,32,0],["Nonkululeko Mlaba","10",0,93,2],["Anneke Bosch","4",0,30,0],["Tumi Sekhukhune","6",0,54,1],["Annerie Dercksen","4",0,35,0],["Sune Luus","4",0,26,0]]},
+{"t":"South Africa","r":224,"w":10,"o":"38.3","ex":{"legbyes":6,"noballs":2,"wides":2},"target":379,
+"bat":[["Laura Wolvaardt","c Richa Ghosh b Kalita",8,9,2,0],["Alexandra Candler","c Richa Ghosh b Shree Charani",37,39,5,0],["Anneke Bosch","c Richa Ghosh b Shafali Verma",65,76,7,2],["Sune Luus","b Shafali Verma",12,13,1,0],["Marizanne Kapp","b Rawat",37,32,5,0],["Annerie Dercksen","c Richa Ghosh b Shafali Verma",7,11,1,0],["Yasmeen Khan","b Sharma",28,28,3,1],["Nadine de Klerk","not out",8,11,1,0],["Ayabonga Khaka","run out (Rawat/Ghosh)",5,8,1,0],["Tumi Sekhukhune","run out (Rawat/Ghosh)",1,4,0,0],["Nonkululeko Mlaba","b Shafali Verma",6,2,0,1]],
+"dnb":[],
+"fow":[[13,"Laura Wolvaardt","1.4"],[73,"Alexandra Candler","14.3"],[113,"Sune Luus","20.3"],[140,"Anneke Bosch","24.1"],[148,"Annerie Dercksen","26.2"],[198,"Marizanne Kapp","33.4"],[204,"Yasmeen Khan","34.4"],[209,"Ayabonga Khaka","36.4"],[218,"Tumi Sekhukhune","38.1"],[224,"Nonkululeko Mlaba","38.3"]],
+"bowl":[["Sayali Satghare","6",0,40,0],["JN Kalita","4",0,27,1],["Shree Charani","7",1,43,1],["Deepti Sharma","8",1,33,1],["P Rawat","7",0,44,1],["Shafali Verma","6.3",0,31,4]]}]},
+
+{"id":"1539526","f":"ODI","d":"2026-12-23","teams":["New Zealand","Bangladesh"],"ev":"Bangladesh Women tour of New Zealand","lb":"Match 3","v":"Bay Oval","c":"Mount Maunganui","res":"New Zealand won by 5 wickets","win":"New Zealand","pom":["Nensi Patel"],"toss":"Bangladesh won the toss and chose to bat",
+"inn":[
+{"t":"Bangladesh","r":162,"w":10,"o":"49.4","ex":{"legbyes":5,"wides":12},
+"bat":[["Dilara Akter","c Brooke Halliday b JM Kerr",11,13,2,0],["Murshida Khatun","c Brooke Halliday b JM Kerr",11,21,2,0],["Sharmin Akhter","lbw b Patel",12,36,1,0],["Nigar Sultana","c Polly Inglis b Mair",41,72,1,0],["Sobhana Mostary","c Polly Inglis b JM Kerr",28,57,3,1],["Afia Ashima","c Hannah Rowe b Patel",9,24,1,0],["Ritu Moni","st Polly Inglis b Patel",8,20,1,0],["Rabeya Khan","c EMA McLeod (sub) b Mair",2,13,0,0],["Nahida Akter","not out",14,23,1,0],["Jannatul Ferdus","c Rosemary Mair b AC Kerr",4,12,0,0],["Habiba Islam","b AC Kerr",5,7,0,0]],
+"dnb":[],
+"fow":[[12,"Dilara Akter","2.5"],[35,"Murshida Khatun","8.5"],[50,"Sharmin Akhter","14.3"],[101,"Sobhana Mostary","28.2"],[115,"Afia Ashima","34.3"],[128,"Ritu Moni","38.5"],[135,"Rabeya Khan","41.5"],[140,"Nigar Sultana","43.2"],[154,"Jannatul Ferdus","47.4"],[162,"Habiba Islam","49.4"]],
+"bowl":[["Jess Kerr","10",1,27,3],["Hannah Rowe","10",1,40,0],["Rosemary Mair","10",0,30,2],["Nensi Patel","10",1,21,3],["Amelia Kerr","9.4",1,39,2]]},
+{"t":"New Zealand","r":163,"w":5,"o":"30.3","ex":{"legbyes":3,"wides":2},"target":163,
+"bat":[["Georgia Plimmer","c & b Nahida Akter",16,24,2,0],["Bella James","lbw b Rabeya Khan",24,26,4,0],["Amelia Kerr","c Ritu Moni b Jannatul Ferdus",68,67,9,0],["Maddy Green","c Rabeya Khan b Jannatul Ferdus",25,28,2,0],["Brooke Halliday","lbw b Rabeya Khan",5,11,0,0],["Izzy Sharp","not out",9,21,0,0],["Jess Kerr","not out",11,6,2,0]],
+"dnb":["Polly Inglis","Hannah Rowe","Rosemary Mair","Nensi Patel"],
+"fow":[[43,"Georgia Plimmer","7.4"],[43,"Bella James","8.4"],[115,"Maddy Green","20.5"],[128,"Brooke Halliday","23.6"],[150,"Amelia Kerr","29.2"]],
+"bowl":[["Habiba Islam","4.3",0,23,0],["Rabeya Khan","10",1,50,2],["Nahida Akter","10",0,50,1],["Ritu Moni","2",0,21,0],["Jannatul Ferdus","4",0,16,2]]}]},
+
+{"id":"1564612","f":"ODI","d":"2026-12-17","teams":["West Indies","Pakistan"],"ev":"Pakistan Women tour of West Indies","lb":"Match 2","v":"Windsor Park, Roseau","c":"Dominica","res":"West Indies won by 39 runs","win":"West Indies","pom":["Chinelle Henry"],"toss":"Pakistan won the toss and chose to field",
+"inn":[
+{"t":"West Indies","r":295,"w":7,"o":"50","ex":{"legbyes":2,"wides":8},
+"bat":[["Hayley Matthews","b Umm-e-Hani",28,30,4,0],["Realeanna Grimmond","c Tuba Hassan b Fatima Sana",5,23,0,0],["Stafanie Taylor","c Fatima Sana b Nashra Sandhu",4,17,0,0],["Naijanni Cumberbatch","c & b Syeda Aroob Shah",0,4,0,0],["Shemaine Campbelle","c & b Nashra Sandhu",97,109,7,0],["Chinelle Henry","c Tuba Hassan b Nashra Sandhu",110,91,4,2],["Deandra Dottin","run out (Sidra Amin)",15,12,0,0],["Jannillea Glasgow","not out",7,7,0,0],["Afy Fletcher","not out",19,7,0,0]],
+"dnb":["Aaliyah Alleyne","Ashmini Munisar"],
+"fow":[[20,"Realeanna Grimmond","6.4"],[34,"Hayley Matthews","9.4"],[36,"Naijanni Cumberbatch","10.3"],[54,"Stafanie Taylor","15.3"],[241,"Shemaine Campbelle","39.3"],[268,"Chinelle Henry","45.3"],[270,"Deandra Dottin","46.5"]],
+"bowl":[["Fatima Sana","8",1,61,1],["Umm-e-Hani","10",0,62,1],["Nashra Sandhu","9.3",0,35,3],["Syeda Aroob Shah","8",1,62,1],["Tuba Hassan","5",0,30,0],["Ayesha Zafar","9.3",0,43,0]]},
+{"t":"Pakistan","r":256,"w":9,"o":"50","ex":{"wides":8},"target":296,
+"bat":[["Sadaf Shamas","c Deandra Dottin b Munisar",13,18,2,0],["Gull Feroza","lbw b Dottin",49,57,3,0],["Sidra Ameen","lbw b Fletcher",26,37,3,0],["Ayesha Zafar","b Matthews",28,28,5,0],["Muneeba Ali","c Jannillea Glasgow b Matthews",7,20,0,0],["Najiha Alvi","c M Mangru (sub) b Taylor",59,61,3,0],["Fatima Sana","c Aaliyah Alleyne b Fletcher",7,7,1,0],["Tuba Hassan","c Jannillea Glasgow b Fletcher",16,23,0,1],["Syeda Aroob Shah","run out (Fletcher/sub)",3,8,0,0],["Umm-e-Hani","not out",32,31,1,1],["Nashra Sandhu","not out",8,10,0,0]],
+"dnb":[],
+"fow":[[31,"Sadaf Shamas","5.1"],[77,"Sidra Ameen","15.6"],[115,"Gull Feroza","22.3"],[120,"Ayesha Zafar","24.3"],[133,"Muneeba Ali","28.2"],[142,"Fatima Sana","29.5"],[182,"Tuba Hassan","37.3"],[191,"Syeda Aroob Shah","39.5"],[233,"Najiha Alvi","46.6"]],
+"bowl":[["Jannillea Glasgow","3",0,18,0],["Ashmini Munisar","10",1,37,1],["Hayley Matthews","10",0,43,2],["Afy Fletcher","10",0,51,3],["Deandra Dottin","4",0,22,1],["Aaliyah Alleyne","2",0,16,0],["Stafanie Taylor","8",0,47,1],["Naijanni Cumberbatch","3",0,22,0]]}]}
+]

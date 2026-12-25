@@ -1,0 +1,733 @@
+{
+ "ODI": {
+  "runs": {
+   "asof": "22 December 2026",
+   "rows": [
+    [
+     "Mithali Raj",
+     "India",
+     7805,
+     ""
+    ],
+    [
+     "Stafanie Taylor",
+     "West Indies",
+     6461,
+     ""
+    ],
+    [
+     "Charlotte Edwards",
+     "England",
+     5992,
+     ""
+    ],
+    [
+     "Suzie Bates",
+     "New Zealand",
+     5982,
+     ""
+    ],
+    [
+     "Laura Wolvaardt",
+     "South Africa",
+     5711,
+     ""
+    ],
+    [
+     "Smriti Mandhana",
+     "India",
+     5686,
+     ""
+    ],
+    [
+     "Harmanpreet Kaur",
+     "India",
+     4874,
+     ""
+    ],
+    [
+     "Ellyse Perry",
+     "Australia",
+     4852,
+     ""
+    ],
+    [
+     "Belinda Clark",
+     "Australia",
+     4844,
+     ""
+    ],
+    [
+     "Karen Rolton",
+     "Australia",
+     4814,
+     ""
+    ]
+   ]
+  },
+  "hs": {
+   "asof": "18 April 2024",
+   "rows": [
+    [
+     "Amelia Kerr",
+     "New Zealand",
+     "232*",
+     "v Ireland, 2018"
+    ],
+    [
+     "Belinda Clark",
+     "Australia",
+     "229*",
+     "v Denmark, 1997"
+    ],
+    [
+     "Chamari Athapaththu",
+     "Sri Lanka",
+     "195*",
+     "v South Africa, 2024"
+    ],
+    [
+     "Deepti Sharma",
+     "India",
+     "188",
+     "v Ireland, 2017"
+    ],
+    [
+     "Laura Wolvaardt",
+     "South Africa",
+     "184*",
+     "v Sri Lanka, 2024"
+    ]
+   ]
+  },
+  "six": {
+   "asof": "22 December 2026",
+   "rows": [
+    [
+     "Deandra Dottin",
+     "West Indies",
+     92,
+     ""
+    ],
+    [
+     "Chloe Tryon",
+     "South Africa",
+     80,
+     ""
+    ],
+    [
+     "Smriti Mandhana",
+     "India",
+     77,
+     ""
+    ],
+    [
+     "Sophie Devine",
+     "New Zealand",
+     75,
+     ""
+    ],
+    [
+     "Lizelle Lee",
+     "South Africa",
+     70,
+     ""
+    ]
+   ]
+  },
+  "wk": {
+   "asof": "22 December 2026",
+   "rows": [
+    [
+     "Jhulan Goswami",
+     "India",
+     255,
+     ""
+    ],
+    [
+     "Shabnim Ismail",
+     "South Africa",
+     191,
+     ""
+    ],
+    [
+     "Marizanne Kapp",
+     "South Africa",
+     187,
+     ""
+    ],
+    [
+     "Cathryn Fitzpatrick",
+     "Australia",
+     180,
+     ""
+    ],
+    [
+     "Anisa Mohammed",
+     "West Indies",
+     180,
+     ""
+    ],
+    [
+     "Deepti Sharma",
+     "India",
+     173,
+     ""
+    ],
+    [
+     "Katherine Sciver-Brunt",
+     "England",
+     170,
+     ""
+    ],
+    [
+     "Ellyse Perry",
+     "Australia",
+     167,
+     ""
+    ],
+    [
+     "Stafanie Taylor",
+     "West Indies",
+     160,
+     ""
+    ],
+    [
+     "Megan Schutt",
+     "Australia",
+     158,
+     ""
+    ]
+   ]
+  },
+  "bb": {
+   "asof": "29 July 2023",
+   "rows": [
+    [
+     "Sajjida Shah",
+     "Pakistan",
+     "7/4",
+     "v Japan, 2003"
+    ],
+    [
+     "Jo Chamberlain",
+     "England",
+     "7/8",
+     "v Denmark, 1991"
+    ],
+    [
+     "Anisa Mohammed",
+     "West Indies",
+     "7/14",
+     "v Pakistan, 2011"
+    ],
+    [
+     "Ellyse Perry",
+     "Australia",
+     "7/22",
+     "v England, 2019"
+    ],
+    [
+     "Shelley Nitschke",
+     "Australia",
+     "7/24",
+     "2005"
+    ]
+   ]
+  },
+  "ct": {
+   "asof": "22 December 2026",
+   "rows": [
+    [
+     "Suzie Bates",
+     "New Zealand",
+     94,
+     ""
+    ],
+    [
+     "Stafanie Taylor",
+     "West Indies",
+     74,
+     ""
+    ],
+    [
+     "Harmanpreet Kaur",
+     "India",
+     69,
+     ""
+    ],
+    [
+     "Jhulan Goswami",
+     "India",
+     69,
+     ""
+    ],
+    [
+     "Suné Luus",
+     "South Africa",
+     67,
+     ""
+    ]
+   ]
+  },
+  "fast": {
+   "asof": null,
+   "rows": [
+    [
+     "Meg Lanning",
+     "Australia",
+     "45 balls",
+     "v New Zealand, 2012"
+    ],
+    [
+     "Smriti Mandhana",
+     "India",
+     "50 balls",
+     "v Australia, 2025"
+    ],
+    [
+     "Karen Rolton",
+     "Australia",
+     "57 balls",
+     "v South Africa, 2000"
+    ],
+    [
+     "Beth Mooney",
+     "Australia",
+     "57 balls",
+     "v India, 2025"
+    ],
+    [
+     "Sophie Devine",
+     "New Zealand",
+     "59 balls",
+     "v Ireland, 2018"
+    ]
+   ]
+  }
+ },
+ "T20I": {
+  "runs": {
+   "asof": "20 October 2026",
+   "rows": [
+    [
+     "Smriti Mandhana",
+     "India",
+     4923,
+     ""
+    ],
+    [
+     "Suzie Bates",
+     "New Zealand",
+     4758,
+     ""
+    ],
+    [
+     "Harmanpreet Kaur",
+     "India",
+     4438,
+     ""
+    ],
+    [
+     "Chamari Athapaththu",
+     "Sri Lanka",
+     4311,
+     ""
+    ],
+    [
+     "Beth Mooney",
+     "Australia",
+     3860,
+     ""
+    ]
+   ]
+  },
+  "fast": {
+   "asof": "31 July 2026",
+   "rows": [
+    [
+     "Deandra Dottin",
+     "West Indies",
+     "38 balls",
+     "v South Africa, 2010"
+    ],
+    [
+     "Deepika Rasangika",
+     "Bahrain",
+     "43 balls",
+     "v Saudi Arabia, 2022"
+    ],
+    [
+     "Alyssa Healy",
+     "Australia",
+     "46 balls",
+     "v Sri Lanka, 2019"
+    ],
+    [
+     "Hillman-Bermejo",
+     "Spain",
+     "46 balls",
+     "v Switzerland, 2026"
+    ],
+    [
+     "Tammy Beaumont",
+     "England",
+     "47 balls",
+     "v South Africa, 2018"
+    ],
+    [
+     "Laura Wolvaardt",
+     "South Africa",
+     "47 balls",
+     "v India, 2026"
+    ],
+    [
+     "Ayesha Zafar",
+     "Pakistan",
+     "47 balls",
+     "v Zimbabwe, 2026"
+    ]
+   ]
+  },
+  "hs": {
+   "asof": "16 December 2025",
+   "rows": [
+    [
+     "Lucia Taylor",
+     "Argentina",
+     "169",
+     "v Chile, 2023"
+    ],
+    [
+     "Deepika Rasangika",
+     "Bahrain",
+     "161*",
+     "v Saudi Arabia, 2022"
+    ],
+    [
+     "Esha Oza",
+     "United Arab Emirates",
+     "158*",
+     "v Bahrain, 2022"
+    ],
+    [
+     "Maria Castiñeiras",
+     "Argentina",
+     "155*",
+     "v Chile, 2023"
+    ],
+    [
+     "Alyssa Healy",
+     "Australia",
+     "148*",
+     "v Sri Lanka, 2019"
+    ],
+    [
+     "Natthakan Chantham",
+     "Thailand",
+     "148*",
+     "v Singapore, 2025"
+    ]
+   ]
+  },
+  "wk": {
+   "asof": "26 November 2026",
+   "rows": [
+    [
+     "Deepti Sharma",
+     "India",
+     191,
+     ""
+    ],
+    [
+     "Thipatcha Putthawong",
+     "Thailand",
+     175,
+     ""
+    ],
+    [
+     "Henriette Ishimwe",
+     "Rwanda",
+     167,
+     ""
+    ],
+    [
+     "Onnicha Kamchomphu",
+     "Thailand",
+     159,
+     ""
+    ],
+    [
+     "Kary Chan",
+     "Hong Kong",
+     155,
+     ""
+    ]
+   ]
+  },
+  "bb": {
+   "asof": "2 September 2026",
+   "rows": [
+    [
+     "Laura Cardoso",
+     "Brazil",
+     "9/4",
+     "v Lesotho, 2026"
+    ],
+    [
+     "Rohmalia Rohmalia",
+     "Indonesia",
+     "7/0",
+     "v Mongolia, 2024"
+    ],
+    [
+     "Frederique Overdijk",
+     "Netherlands",
+     "7/3",
+     "v France, 2021"
+    ],
+    [
+     "Alison Stocks",
+     "Argentina",
+     "7/3",
+     "v Peru, 2022"
+    ],
+    [
+     "Chamari Athapaththu",
+     "Sri Lanka",
+     "7/5",
+     "v Indonesia, 2026"
+    ]
+   ]
+  },
+  "ct": {
+   "asof": "26 November 2026",
+   "rows": [
+    [
+     "Suzie Bates",
+     "New Zealand",
+     98,
+     ""
+    ],
+    [
+     "Harmanpreet Kaur",
+     "India",
+     81,
+     ""
+    ],
+    [
+     "Nat Sciver-Brunt",
+     "England",
+     75,
+     ""
+    ],
+    [
+     "Jenny Gunn",
+     "England",
+     58,
+     ""
+    ],
+    [
+     "Nilakshi de Silva",
+     "Sri Lanka",
+     57,
+     ""
+    ]
+   ]
+  }
+ },
+ "Test": {
+  "runs": {
+   "asof": "23 October 2021",
+   "rows": [
+    [
+     "Jan Brittin",
+     "England",
+     1935,
+     ""
+    ],
+    [
+     "Charlotte Edwards",
+     "England",
+     1676,
+     ""
+    ],
+    [
+     "Rachael Heyhoe Flint",
+     "England",
+     1594,
+     ""
+    ],
+    [
+     "Debbie Hockley",
+     "New Zealand",
+     1301,
+     ""
+    ],
+    [
+     "Carole Hodges",
+     "England",
+     1164,
+     ""
+    ]
+   ]
+  },
+  "hs": {
+   "asof": "20 May 2026",
+   "rows": [
+    [
+     "Kiran Baluch",
+     "Pakistan",
+     "242",
+     "v West Indies, 2003"
+    ],
+    [
+     "Mithali Raj",
+     "India",
+     "214",
+     "v England, 2002"
+    ],
+    [
+     "Ellyse Perry",
+     "Australia",
+     "213*",
+     "v England, 2017"
+    ],
+    [
+     "Annabel Sutherland",
+     "Australia",
+     "210",
+     "v South Africa, 2023"
+    ],
+    [
+     "Karen Rolton",
+     "Australia",
+     "209*",
+     "v England, 2001"
+    ]
+   ]
+  },
+  "wk": {
+   "asof": "23 October 2021",
+   "rows": [
+    [
+     "Mary Duggan",
+     "England",
+     77,
+     ""
+    ],
+    [
+     "Betty Wilson",
+     "Australia",
+     68,
+     ""
+    ],
+    [
+     "Diana Edulji",
+     "India",
+     63,
+     ""
+    ],
+    [
+     "Myrtle Maclagan",
+     "England",
+     60,
+     ""
+    ],
+    [
+     "Cathryn Fitzpatrick",
+     "Australia",
+     60,
+     ""
+    ],
+    [
+     "Shubhangi Kulkarni",
+     "India",
+     60,
+     ""
+    ]
+   ]
+  },
+  "bb": {
+   "asof": "30 June 2024",
+   "rows": [
+    [
+     "Neetu David",
+     "India",
+     "8/53",
+     "v England, 1995"
+    ],
+    [
+     "Ashleigh Gardner",
+     "Australia",
+     "8/66",
+     "v England, 2023"
+    ],
+    [
+     "Sneh Rana",
+     "India",
+     "8/77",
+     "v South Africa, 2024"
+    ],
+    [
+     "Mary Duggan",
+     "England",
+     "7/6",
+     "v Australia, 1957"
+    ],
+    [
+     "Betty Wilson",
+     "Australia",
+     "7/7",
+     "v England, 1957"
+    ]
+   ]
+  },
+  "ct": {
+   "asof": "23 October 2021",
+   "rows": [
+    [
+     "Carole Hodges",
+     "England",
+     25,
+     ""
+    ],
+    [
+     "Sudha Shah",
+     "India",
+     21,
+     ""
+    ],
+    [
+     "Lyn Fullston",
+     "Australia",
+     20,
+     ""
+    ],
+    [
+     "Hazel Sanders",
+     "England",
+     15,
+     ""
+    ],
+    [
+     "Lydia Greenway",
+     "England",
+     15,
+     ""
+    ]
+   ]
+  }
+ },
+ "ODI_average": {
+  "Mithali Raj": "50.68",
+  "Stafanie Taylor": "42.78",
+  "Charlotte Edwards": "38.16",
+  "Suzie Bates": "37.86",
+  "Laura Wolvaardt": "50.09",
+  "Smriti Mandhana": "48.18",
+  "Harmanpreet Kaur": "38.76",
+  "Ellyse Perry": "51.07",
+  "Belinda Clark": "47.49"
+ }
+}
