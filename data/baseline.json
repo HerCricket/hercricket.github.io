@@ -1,14 +1,14 @@
 {
- "matches": 4692,
- "players": 3434,
- "last": "2026-12-23",
- "day": "2026-12-31",
+ "matches": 4706,
+ "players": 3442,
+ "last": "2026-12-31",
+ "day": "2027-01-02",
  "count": {
   "Test": 25,
   "ODI": 632,
-  "T20I": 2257,
+  "T20I": 2265,
   "WBBL": 562,
-  "DomT20": 528,
+  "DomT20": 534,
   "Leagues": 85,
   "Dom50": 327,
   "Hundred": 188,
@@ -28,11 +28,11 @@
   "lead_Test.js": 1,
   "lead_WBBL.js": 1,
   "lead_WPL.js": 1,
-  "m": 4692,
+  "m": 4706,
   "matches.js": 1,
-  "p": 3434,
+  "p": 3442,
   "records.js": 1,
-  "v": 3155,
+  "v": 3162,
   "versus.js": 1
  }
 }
